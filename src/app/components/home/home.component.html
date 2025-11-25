@@ -1,0 +1,19 @@
+<div class="container">
+  <div class="left-section">
+    <img src="assets/ranger.png" alt="Logo da Ford">
+  </div>
+  <div class="right-section">
+    <div class="login-box">
+      <img src="assets/ford.png" alt="Logo da Ford">
+      <h2>Boas-vindas</h2>
+      <form (ngSubmit)="onSubmit()" #loginForm="">
+        <input type="nome" name="nome" ngModel placeholder="Insira seu nome" required>
+        <input type="senha" name="senha" ngModel placeholder="Insira sua senha" required>
+        <label>
+          <input type="checkbox" name="remember" ngModel> Logar automaticamente
+        </label>
+        <button type="submit">Entrar</button>
+      </form>
+    </div>
+  </div>
+</div>

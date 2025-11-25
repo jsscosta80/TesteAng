@@ -1,0 +1,28 @@
+<div class="container">
+    <header>
+      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+      <nav id="menu" class="menu">
+        <ul>
+          <li><a href="">Home</a></li>
+          <li><a href="dashboard.component.html">Dashboard</a></li>
+        </ul>
+      </nav>
+      <button class="logout">Logout</button>
+    </header>
+
+    <main>
+      <img src="/src/assets/territory.png" alt="Territory">
+      <div class="welcome-card">
+        <h1>Bem-vindo ao Sistema Ford</h1>
+        <p>Login efetuado com sucesso.</p>
+        <button>OK</button>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('menu');
+      menu.classList.toggle('hidden');
+    }
+  </script>
